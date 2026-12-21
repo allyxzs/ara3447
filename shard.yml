@@ -1,0 +1,10 @@
+name: ara3447
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Flowers & Pollinators Sowing Calendar — turns a sowing day for flower patches into germination, harvest and succession dates (ARA 3447, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3447:
+    main: src/main.cr
